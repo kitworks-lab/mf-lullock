@@ -120,7 +120,7 @@ function frame(now) {
     if (mode === 'rest') view.breath = breathingAt(breathing.clock);
   }
   const quiet = mode === 'breath' || mode === 'rest' || view.breath;
-  hint.style.opacity = quiet ? '0' : String(0.5 * (1 - 0.85 * view.puzzle.stillness));
+  hint.style.opacity = quiet ? '0' : String(0.5 * (1 - 0.85 * view.puzzle.stillness) * (hint.classList.contains('faded') ? 0.25 : 1));
   render(ctx, view);
   requestAnimationFrame(frame);
 }

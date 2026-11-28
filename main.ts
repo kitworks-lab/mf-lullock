@@ -3,6 +3,10 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier, DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+/**
+ * Lullock's deterministic dossier hand-in:
+ * resolves the directory of this module for locating the game files.
+ */
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = resolve(process.env.MAKEFUN_OUTPUT_DIR ?? '/output');
 
