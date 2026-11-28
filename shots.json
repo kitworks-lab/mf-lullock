@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "file": "1-opening.jpg", "url": "/?shot=opening&seed=1", "width": 1280, "height": 800 },
+    { "file": "2-mid-session.jpg", "url": "/?shot=mid&seed=1", "width": 1280, "height": 800 },
+    { "file": "3-dim-settling.jpg", "url": "/?shot=dim&seed=1", "width": 1280, "height": 800 },
+    { "file": "4-breathing-cue.jpg", "url": "/?shot=breath&seed=1", "width": 1280, "height": 800 }
+  ]
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock</title>
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <canvas id="dial" tabindex="0" aria-label="Lullock dial: five concentric rings. Left and Right rotate the chosen ring, Up and Down choose a ring."></canvas>
+  <h1 class="wordmark" id="wordmark">Lullock</h1>
+  <p class="hint" id="hint">Drag a ring, or use arrow keys &middot; Up/Down chooses a ring &middot; M mutes &middot; R begins anew</p>
+  <p class="rest" id="rest" hidden>Rest well &middot; Space or click to begin a new quiet night</p>
+  <p class="sr" id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
